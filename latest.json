@@ -1,13 +1,13 @@
 {
- "version": "0.24.0",
- "file": "wayward-0.24.0.pck",
- "sha": "6d52a0ebc21f202729a4726be9d9ae2d4d09e37c1cccfc7683fea2f67ef51f95",
- "size": 24687992,
+ "version": "0.25.0",
+ "file": "wayward-0.25.0.pck",
+ "sha": "416ac997bb99384537c9b78a8ef5a01479ce6c8256e6291b60a4ba41f8db6e67",
+ "size": 24699844,
  "app": 1,
  "news": [
-  "Things to wear! Eighteen hats, coats and shoes, three for each color, each with a small power of its own",
-  "Everyone sees them on you, and any piece fits any body and goes with any other",
-  "Foes drop them. Head, chest and feet have their places on your page of the book",
-  "Among them: a cap of leaves, a moth's shawl over a nightgown, and slippers that let you fall like a feather"
+  "One outfit instead of three pieces: six sets, each with one stronger power, and its headpiece can come off",
+  "R is your ultimate. Your strongest ability moved there. To rest after a win, press B now",
+  "Click the mouse wheel to put your weapons away, and F7 to send us feedback without leaving the game",
+  "Halflings, eyes at your own height, shots that leave the weapon, axes that face forward, smoother strikes"
  ]
 }
