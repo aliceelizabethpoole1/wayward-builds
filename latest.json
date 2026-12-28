@@ -1,13 +1,12 @@
 {
- "version": "0.25.0",
- "file": "wayward-0.25.0.pck",
- "sha": "416ac997bb99384537c9b78a8ef5a01479ce6c8256e6291b60a4ba41f8db6e67",
- "size": 24699844,
+ "version": "0.32.0",
+ "file": "wayward-0.32.0.pck",
+ "sha": "cf8138357fff9748d63efcfa1e559ef7465c181ce8e45f642617329464c7a955",
+ "size": 24815668,
  "app": 1,
  "news": [
-  "One outfit instead of three pieces: six sets, each with one stronger power, and its headpiece can come off",
-  "R is your ultimate. Your strongest ability moved there. To rest after a win, press B now",
-  "Click the mouse wheel to put your weapons away, and F7 to send us feedback without leaving the game",
-  "Halflings, eyes at your own height, shots that leave the weapon, axes that face forward, smoother strikes"
+  "Five new classes for two pips of one color: Shieldbearer, Lightcaller, Tidewatcher, Hexblade and Outrider, each with its own clothes, two abilities, an ultimate and a weapon",
+  "Time your blocks and pay it all back, plant a light, break the ice, buy power with blood, or never stand still",
+  "A new weapon, the Dawn Censer: every hit leaves a small light that heals"
  ]
 }
