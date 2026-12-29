@@ -1,12 +1,13 @@
 {
- "version": "0.32.0",
- "file": "wayward-0.32.0.pck",
- "sha": "cf8138357fff9748d63efcfa1e559ef7465c181ce8e45f642617329464c7a955",
- "size": 24815668,
+ "version": "0.33.0",
+ "file": "wayward-0.33.0.pck",
+ "sha": "e978f360e709ebe5070bef4ba07890ef8f2a8386ec6271a5a30eca0020f415d9",
+ "size": 25970952,
  "app": 1,
  "news": [
-  "Five new classes for two pips of one color: Shieldbearer, Lightcaller, Tidewatcher, Hexblade and Outrider, each with its own clothes, two abilities, an ultimate and a weapon",
-  "Time your blocks and pay it all back, plant a light, break the ice, buy power with blood, or never stand still",
-  "A new weapon, the Dawn Censer: every hit leaves a small light that heals"
+  "From your notes: gear is your clothes and never a hat; the head has its own slot, with fourteen hats just for fun",
+  "Every set has a shape of its own, up to three tamed creatures walk with you, and the older abilities use Seeds, Spirits, Rage and the rest",
+  "Light armor dodges cheaper, heavy armor holds more; H puts your weapons away",
+  "Five new classes for two pips: Beastkin, Mindblade, Chronoknight, Lawkeeper and Blood Cleric"
  ]
 }
