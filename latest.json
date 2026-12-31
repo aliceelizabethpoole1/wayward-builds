@@ -1,13 +1,14 @@
 {
- "version": "0.33.0",
- "file": "wayward-0.33.0.pck",
- "sha": "e978f360e709ebe5070bef4ba07890ef8f2a8386ec6271a5a30eca0020f415d9",
- "size": 25970952,
+ "version": "0.34.0",
+ "file": "wayward-0.34.0.pck",
+ "sha": "992ce976b087c732f66ceafd1056e1c1e37637dc3ae2c6a4f848ef8859becf95",
+ "size": 47579960,
  "app": 1,
  "news": [
-  "From your notes: gear is your clothes and never a hat; the head has its own slot, with fourteen hats just for fun",
-  "Every set has a shape of its own, up to three tamed creatures walk with you, and the older abilities use Seeds, Spirits, Rage and the rest",
-  "Light armor dodges cheaper, heavy armor holds more; H puts your weapons away",
-  "Five new classes for two pips: Beastkin, Mindblade, Chronoknight, Lawkeeper and Blood Cleric"
+  "New bodies for everyone: five shapes, five chests, and with no gear on you see the plain body",
+  "New faces: eyes, brows, noses, mouths, ears, marks, makeup and glasses, each its own choice in any color. Bald, too",
+  "A new race: Slimefolk, green Dew and purple Haze, see-through but for what they wear",
+  "The new film look: glow, grain and warm light (Settings, Film look)",
+  "Hair, clothes and movements are still the old ones for now; the new ones come as they are finished"
  ]
 }
