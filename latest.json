@@ -1,13 +1,13 @@
 {
- "version": "0.35.0",
- "file": "wayward-0.35.0.pck",
- "sha": "12bb447a3092f610c35ba076335c99ff5ccb065493e39fed19761f6dd457897e",
- "size": 47754572,
+ "version": "0.36.0",
+ "file": "wayward-0.36.0.pck",
+ "sha": "7b1a3958474b45fc5c922fada59979004668bff1e968ca2cc2282b96e17439d7",
+ "size": 25756388,
  "app": 1,
  "news": [
-  "White's clothes: Blunt bangs, the Chapel veil and Cathedral Plate, the first made for the new bodies",
-  "The first set for three pips, the Bulwark (three white): Cathedral Plate, Barrier and the Tower Shield",
-  "Cathedral Plate: friends behind you take a third less damage, whatever you are doing",
-  "Everyone can wear all of it: any race, shape and chest, and the hair in any color"
+  "Everybody is one light model now: a third of the triangles, and the game is half as large to load",
+  "Round bodies: the chest keeps its form, with and without clothes",
+  "Clothes lie better on full chests: no more capes that stand out in a point",
+  "Fists close round what they hold, with the thumb over the fingers"
  ]
 }
