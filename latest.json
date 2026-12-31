@@ -1,14 +1,13 @@
 {
- "version": "0.34.0",
- "file": "wayward-0.34.0.pck",
- "sha": "992ce976b087c732f66ceafd1056e1c1e37637dc3ae2c6a4f848ef8859becf95",
- "size": 47579960,
+ "version": "0.35.0",
+ "file": "wayward-0.35.0.pck",
+ "sha": "12bb447a3092f610c35ba076335c99ff5ccb065493e39fed19761f6dd457897e",
+ "size": 47754572,
  "app": 1,
  "news": [
-  "New bodies for everyone: five shapes, five chests, and with no gear on you see the plain body",
-  "New faces: eyes, brows, noses, mouths, ears, marks, makeup and glasses, each its own choice in any color. Bald, too",
-  "A new race: Slimefolk, green Dew and purple Haze, see-through but for what they wear",
-  "The new film look: glow, grain and warm light (Settings, Film look)",
-  "Hair, clothes and movements are still the old ones for now; the new ones come as they are finished"
+  "White's clothes: Blunt bangs, the Chapel veil and Cathedral Plate, the first made for the new bodies",
+  "The first set for three pips, the Bulwark (three white): Cathedral Plate, Barrier and the Tower Shield",
+  "Cathedral Plate: friends behind you take a third less damage, whatever you are doing",
+  "Everyone can wear all of it: any race, shape and chest, and the hair in any color"
  ]
 }
