@@ -1,12 +1,13 @@
 {
- "version": "0.37.0",
- "file": "wayward-0.37.0.pck",
- "sha": "b2fd6f509106f68175e102e7c78e7ca0cd663cf2129848b546cea0cc0af67d92",
- "size": 25906108,
+ "version": "0.38.0",
+ "file": "wayward-0.38.0.pck",
+ "sha": "4ceedfed5f0581a01f29bef9fe45f84510ac1a8964f1242fa55bc09a6cfdc7ad",
+ "size": 25907420,
  "app": 1,
  "news": [
-  "The Reaper's Scythe is new: a dark broken moon, with a lantern hanging in it",
-  "Its lantern burns brighter the more Spirits are near you, white at five",
-  "Dev mode has a new switch: Mannequins, everybody in grey, for work on bodies and gear"
+  "Riley's fixes: Mist Form is only a cloud, the Verdict Rod is held right, the Spirit Hammer comes back to the hand that threw it, and an empty hand hangs down",
+  "Moon Claws hit twice as hard every third time, without the leap; the Eldritch Tome no longer drags foes; the Verdict Rod Staggers",
+  "Rallying Cry, Challenge and Daybreak reach much farther; Shaft of Noon grows with Fellowship; Rebuke hurts a little; Blaze of Glory hits harder",
+  "Creatures stay put when you only turn, so you can look at them; Court in Session is now Judgement; reminders can be switched off in Settings"
  ]
 }
