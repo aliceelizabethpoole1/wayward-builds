@@ -1,13 +1,12 @@
 {
- "version": "0.36.0",
- "file": "wayward-0.36.0.pck",
- "sha": "7b1a3958474b45fc5c922fada59979004668bff1e968ca2cc2282b96e17439d7",
- "size": 25756388,
+ "version": "0.37.0",
+ "file": "wayward-0.37.0.pck",
+ "sha": "b2fd6f509106f68175e102e7c78e7ca0cd663cf2129848b546cea0cc0af67d92",
+ "size": 25906108,
  "app": 1,
  "news": [
-  "Everybody is one light model now: a third of the triangles, and the game is half as large to load",
-  "Round bodies: the chest keeps its form, with and without clothes",
-  "Clothes lie better on full chests: no more capes that stand out in a point",
-  "Fists close round what they hold, with the thumb over the fingers"
+  "The Reaper's Scythe is new: a dark broken moon, with a lantern hanging in it",
+  "Its lantern burns brighter the more Spirits are near you, white at five",
+  "Dev mode has a new switch: Mannequins, everybody in grey, for work on bodies and gear"
  ]
 }
