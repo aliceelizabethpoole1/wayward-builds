@@ -1,13 +1,12 @@
 {
- "version": "0.39.0",
- "file": "wayward-0.39.0.pck",
- "sha": "4a63074bce6ae43db33a903c49974fe48aaed77fb582e332fcf4f72f1db0a681",
- "size": 25915980,
+ "version": "0.40.0",
+ "file": "wayward-0.40.0.pck",
+ "sha": "148c2df7c5992a38b144a505e2b589a542ee251d32c77701f6200984b32633ac",
+ "size": 25916252,
  "app": 1,
  "news": [
-  "Daggers, hand axes and spears throw on right click and come back to you; a pair crosses in an X, a spear goes farther the longer you hold it",
-  "A raised shield stops everything in front of you and costs stamina, not health. Out of stamina, your guard breaks",
-  "With a shield up, the other button dashes into a bash. With the Tower Shield, hold it to charge",
-  "The Sickle's right click is a wide swing that throws foes aside"
+  "The round body has full arms, legs, hips and belly now, where she had thin limbs",
+  "The broad-shouldered body has stronger upper arms, thighs and calves",
+  "Arms get out of the way of a body faster when you swing"
  ]
 }
